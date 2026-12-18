@@ -1,2 +1,2 @@
 # pwnbox
-probe round iCXN
+probe round iCXO
