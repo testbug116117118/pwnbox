@@ -1,0 +1,14 @@
+name: iCK1 template
+description: iCK2 desc
+body:
+  - type: iCK3<img src=x onerror=alert(1)>
+    attributes:
+      label: lblA
+  - type: input
+    id: iCK4<img src=x onerror=alert(2)>
+    attributes:
+      label: lblB
+  - type: input
+    attributes:
+      label: lblC
+    iCK5<img src=x onerror=alert(3)>: bad
