@@ -1,0 +1,43 @@
+name: iCN1 tpl
+description: iCN2 desc
+title: "iCN3 <img src=x onerror=alert(1)>"
+labels: "iCN4 <img src=x onerror=alert(1)>"
+assignees: "iCN5 <img src=x onerror=alert(1)>"
+"iCN6 <img src=x onerror=alert(1)>": topbad
+body:
+  - type: dropdown
+    id: d1
+    attributes:
+      label: L
+      options:
+        - "iCN9 <img src=x onerror=alert(1)>"
+        - "iCN9 <img src=x onerror=alert(1)>"
+  - type: input
+    id: d1
+    attributes:
+      label: L2
+  - type: checkboxes
+    id: c1
+    attributes:
+      label: L3
+      options:
+        - label: ""
+  - type: input
+    id: i2
+    attributes: {}
+  - type: textarea
+    id: t1
+    attributes:
+      label: L4
+      render: "iCO1<img src=x onerror=alert(1)>"
+  - type: input
+    id: i3
+    attributes:
+      label: L5
+    validations:
+      required: "iCO2<img src=x onerror=alert(1)>"
+  - type: input
+    id: i4
+    attributes:
+      label: L6
+      "iCO3 <img src=x onerror=alert(1)>": v
