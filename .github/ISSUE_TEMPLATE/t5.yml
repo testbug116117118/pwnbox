@@ -1,0 +1,7 @@
+name: iCP1 tpl
+description: iCP2
+body:
+  - type: input
+    attributes:
+      label: ok
+   iCP3 <img src=x onerror=alert(1)>: "broken indent
