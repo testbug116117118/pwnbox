@@ -1,0 +1,23 @@
+= iCXP adoc
+
+A01 +++<img src=x onerror=alert(1)>+++
+
+A02 pass:[<img src=x onerror=alert(2)>]
+
+A03 +++<script>alert(3)</script>+++
+
+A04 link:javascript:alert(5)[click5]
+
+A05 image::javascript:alert(6)[alt6]
+
+A06 pass:[<svg onload=alert(7)>]
+
+A07 ++++
+<iframe srcdoc="&lt;script&gt;alert(8)&lt;/script&gt;"></iframe>
+++++
+
+A08 pass:q[<b onmouseover=alert(9)>hov</b>]
+
+A09 xref:javascript:alert(10)[x10]
+
+A10 +++<style>*{x:y}</style><math><mtext><table><mglyph><style><!--</style><img src=x onerror=alert(11)>--></math>+++
